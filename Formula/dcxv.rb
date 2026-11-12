@@ -1,21 +1,21 @@
 class Dcxv < Formula
   desc "Manage DCXV servers, orders and payments from the terminal"
   homepage "https://dcxv.com/cli"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dcxv-com/dcxv-cli/releases/download/v0.8.1/dcxv-macos-arm64"
-      sha256 "514147300b64c173dd07a094cc5a59a6b95c8c934ad98a82b2052cbc17b581cc"
+      url "https://github.com/dcxv-com/dcxv-cli/releases/download/v0.8.2/dcxv-macos-arm64"
+      sha256 "5d899175882661cc816062f4e6a0bcf2bd5639dd99df674e332c6c209339e1bd"
 
       def install
         bin.install "dcxv-macos-arm64" => "dcxv"
       end
     end
     on_intel do
-      url "https://github.com/dcxv-com/dcxv-cli/releases/download/v0.8.1/dcxv-macos-x64"
-      sha256 "88d84c5d1027972a525901f3668b7b3fea1230da455ad72a5e404e18725dd94c"
+      url "https://github.com/dcxv-com/dcxv-cli/releases/download/v0.8.2/dcxv-macos-x64"
+      sha256 "7bdc8b78d3af8061194855a5e133edd1514536317abe86bfceb2a6ad28244abd"
 
       def install
         bin.install "dcxv-macos-x64" => "dcxv"
